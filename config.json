@@ -1,0 +1,8 @@
+{
+  "port": 35577,
+  "url": "https://www.douyin.com/",
+  "cooldown_seconds": 0,
+  "focus_keyword": "抖音",
+  "switch_back_on_respawn": true,
+  "pause_media_on_respawn": true
+}
